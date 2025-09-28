@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Study Planner — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">📚</div>
+      <h1>Smart Study Planner</h1>
+    </div>
+    <nav>
+      <a href="planner.html" class="btn">Open Planner ➜</a>
+      <button id="darkToggle" class="btn secondary">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="home-hero">
+    <section class="hero-card">
+      <h2>Plan smarter. <span class="highlight">Study better 🚀</span></h2>
+      <p>Organize your study tasks with deadlines, priorities, progress tracking, and a calendar view. Stay consistent and stress-free.</p>
+      <div class="home-cta">
+        <a href="planner.html" class="btn btn-primary">✨ Start Planning</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>📝 Task Manager</h3>
+      <p>Add, edit, delete, and mark tasks as completed.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📅 Calendar View</h3>
+      <p>Visualize due dates on a mini calendar.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📊 Progress Tracking</h3>
+      <p>See your study completion progress instantly.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🌙 Dark Mode</h3>
+      <p>Switch themes to focus better.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>Made with ❤️ — Smart Study Planner</p>
+  </footer>
+
+  <script>
+    // Dark Mode Toggle
+    const toggle = document.getElementById("darkToggle");
+    toggle.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+    });
+  </script>
+</body>
+</html>
